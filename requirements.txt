@@ -1,0 +1,8 @@
+openai
+python_dotenv
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+zhipuai
+langgraph
