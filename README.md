@@ -6,12 +6,13 @@
 任务3：ReAct 智能体——工具调用入门
 任务4：AI 智能体核心术语表
 
-## 运行方式
-待补充。
+
 
 ## 环境变量
-1.复制 `.env.example` 为 `.env`，填入自己的密钥。
-2.安装依赖：
+1.创建并激活虚拟环境：
 
    ```powershell
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+2.安装依赖：
    pip install -r requirements.txt
